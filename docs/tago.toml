@@ -1,0 +1,10 @@
+title       = "xima"
+baseURL     = "https://ximalaya-cli.tamnd.com/"
+description = "Ximalaya podcast and audio CLI"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/ximalaya-cli"
